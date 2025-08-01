@@ -6,33 +6,66 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXFileReference section */
-		4ECA9BB12E37FA860025E0DF /* ToDoApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToDoApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
-/* End PBXFileReference section */
+/* Begin PBXBuildFile section */
+		4EC0DF782E3CF7BE002D7EFC /* Date+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EC0DF772E3CF7AF002D7EFC /* Date+Extension.swift */; };
+		4ECA9BC92E3802400025E0DF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4ECA9BC52E3802400025E0DF /* Assets.xcassets */; };
+		4ECA9BCA2E3802400025E0DF /* ToDoAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ECA9BC32E3802400025E0DF /* ToDoAppApp.swift */; };
+		4ECA9BD22E38029B0025E0DF /* Task.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ECA9BD12E3802980025E0DF /* Task.swift */; };
+		4ECA9BD62E3802D60025E0DF /* AddTaskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ECA9BD52E3802D60025E0DF /* AddTaskView.swift */; };
+		4ECA9BD82E3802DA0025E0DF /* TaskListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ECA9BD72E3802DA0025E0DF /* TaskListView.swift */; };
+		4ECA9BDC2E3804920025E0DF /* AppNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ECA9BDB2E38048D0025E0DF /* AppNavigation.swift */; };
+		4ECA9BDF2E3804BB0025E0DF /* TimeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ECA9BDD2E3804BB0025E0DF /* TimeService.swift */; };
+		4ECA9BE12E3932780025E0DF /* DataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ECA9BE02E3932760025E0DF /* DataService.swift */; };
+		4ECA9BE42E3933590025E0DF /* SQLite in Frameworks */ = {isa = PBXBuildFile; productRef = 4ECA9BE32E3933590025E0DF /* SQLite */; };
+		4ECA9BE82E39346F0025E0DF /* TaskViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ECA9BE72E39346B0025E0DF /* TaskViewModel.swift */; };
+		4ECA9BEA2E3A90F40025E0DF /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ECA9BE92E3A90F40025E0DF /* SettingsView.swift */; };
+		4ECA9BEE2E3AA5180025E0DF /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 4ECA9BEC2E3AA5180025E0DF /* Localizable.strings */; };
+		4ECA9BF12E3AA86F0025E0DF /* LanguageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ECA9BF02E3AA86E0025E0DF /* LanguageManager.swift */; };
+/* End PBXBuildFile section */
 
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		4ECA9BB32E37FA860025E0DF /* ToDoApp */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ToDoApp;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
+/* Begin PBXFileReference section */
+		4EC0DF772E3CF7AF002D7EFC /* Date+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Extension.swift"; sourceTree = "<group>"; };
+		4ECA9BB12E37FA860025E0DF /* ToDoApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToDoApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4ECA9BC32E3802400025E0DF /* ToDoAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToDoAppApp.swift; sourceTree = "<group>"; };
+		4ECA9BC52E3802400025E0DF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4ECA9BD12E3802980025E0DF /* Task.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Task.swift; sourceTree = "<group>"; };
+		4ECA9BD52E3802D60025E0DF /* AddTaskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTaskView.swift; sourceTree = "<group>"; };
+		4ECA9BD72E3802DA0025E0DF /* TaskListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskListView.swift; sourceTree = "<group>"; };
+		4ECA9BDB2E38048D0025E0DF /* AppNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppNavigation.swift; sourceTree = "<group>"; };
+		4ECA9BDD2E3804BB0025E0DF /* TimeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeService.swift; sourceTree = "<group>"; };
+		4ECA9BE02E3932760025E0DF /* DataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataService.swift; sourceTree = "<group>"; };
+		4ECA9BE72E39346B0025E0DF /* TaskViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskViewModel.swift; sourceTree = "<group>"; };
+		4ECA9BE92E3A90F40025E0DF /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		4ECA9BEB2E3AA38A0025E0DF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		4ECA9BED2E3AA5180025E0DF /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		4ECA9BEF2E3AA51B0025E0DF /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/Localizable.strings; sourceTree = "<group>"; };
+		4ECA9BF02E3AA86E0025E0DF /* LanguageManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguageManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		4ECA9BAE2E37FA860025E0DF /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4ECA9BE42E3933590025E0DF /* SQLite in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		4EC0DF762E3CF79D002D7EFC /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				4EC0DF772E3CF7AF002D7EFC /* Date+Extension.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
 		4ECA9BA82E37FA860025E0DF = {
 			isa = PBXGroup;
 			children = (
-				4ECA9BB32E37FA860025E0DF /* ToDoApp */,
+				4ECA9BC82E3802400025E0DF /* ToDoApp */,
 				4ECA9BB22E37FA860025E0DF /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +76,75 @@
 				4ECA9BB12E37FA860025E0DF /* ToDoApp.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		4ECA9BC42E3802400025E0DF /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				4ECA9BDB2E38048D0025E0DF /* AppNavigation.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		4ECA9BC82E3802400025E0DF /* ToDoApp */ = {
+			isa = PBXGroup;
+			children = (
+				4ECA9BEB2E3AA38A0025E0DF /* Info.plist */,
+				4ECA9BCD2E3802460025E0DF /* MVVM */,
+				4ECA9BC42E3802400025E0DF /* Navigation */,
+				4ECA9BDE2E3804BB0025E0DF /* Services */,
+				4ECA9BC52E3802400025E0DF /* Assets.xcassets */,
+				4EC0DF762E3CF79D002D7EFC /* Extensions */,
+				4ECA9BEC2E3AA5180025E0DF /* Localizable.strings */,
+				4ECA9BC32E3802400025E0DF /* ToDoAppApp.swift */,
+			);
+			path = ToDoApp;
+			sourceTree = "<group>";
+		};
+		4ECA9BCD2E3802460025E0DF /* MVVM */ = {
+			isa = PBXGroup;
+			children = (
+				4ECA9BCE2E38024F0025E0DF /* Model */,
+				4ECA9BCF2E3802580025E0DF /* View */,
+				4ECA9BD02E38025F0025E0DF /* ViewModel */,
+			);
+			path = MVVM;
+			sourceTree = "<group>";
+		};
+		4ECA9BCE2E38024F0025E0DF /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				4ECA9BD12E3802980025E0DF /* Task.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		4ECA9BCF2E3802580025E0DF /* View */ = {
+			isa = PBXGroup;
+			children = (
+				4ECA9BD72E3802DA0025E0DF /* TaskListView.swift */,
+				4ECA9BD52E3802D60025E0DF /* AddTaskView.swift */,
+				4ECA9BE92E3A90F40025E0DF /* SettingsView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		4ECA9BD02E38025F0025E0DF /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				4ECA9BE72E39346B0025E0DF /* TaskViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		4ECA9BDE2E3804BB0025E0DF /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				4ECA9BE02E3932760025E0DF /* DataService.swift */,
+				4ECA9BF02E3AA86E0025E0DF /* LanguageManager.swift */,
+				4ECA9BDD2E3804BB0025E0DF /* TimeService.swift */,
+			);
+			path = Services;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -60,11 +162,9 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				4ECA9BB32E37FA860025E0DF /* ToDoApp */,
-			);
 			name = ToDoApp;
 			packageProductDependencies = (
+				4ECA9BE32E3933590025E0DF /* SQLite */,
 			);
 			productName = ToDoApp;
 			productReference = 4ECA9BB12E37FA860025E0DF /* ToDoApp.app */;
@@ -91,9 +191,13 @@
 			knownRegions = (
 				en,
 				Base,
+				ar,
 			);
 			mainGroup = 4ECA9BA82E37FA860025E0DF;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				4ECA9BE22E3933590025E0DF /* XCRemoteSwiftPackageReference "SQLite" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 4ECA9BB22E37FA860025E0DF /* Products */;
 			projectDirPath = "";
@@ -109,6 +213,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4ECA9BC92E3802400025E0DF /* Assets.xcassets in Resources */,
+				4ECA9BEE2E3AA5180025E0DF /* Localizable.strings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,10 +225,33 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4ECA9BD82E3802DA0025E0DF /* TaskListView.swift in Sources */,
+				4EC0DF782E3CF7BE002D7EFC /* Date+Extension.swift in Sources */,
+				4ECA9BD22E38029B0025E0DF /* Task.swift in Sources */,
+				4ECA9BD62E3802D60025E0DF /* AddTaskView.swift in Sources */,
+				4ECA9BEA2E3A90F40025E0DF /* SettingsView.swift in Sources */,
+				4ECA9BCA2E3802400025E0DF /* ToDoAppApp.swift in Sources */,
+				4ECA9BDC2E3804920025E0DF /* AppNavigation.swift in Sources */,
+				4ECA9BDF2E3804BB0025E0DF /* TimeService.swift in Sources */,
+				4ECA9BE82E39346F0025E0DF /* TaskViewModel.swift in Sources */,
+				4ECA9BE12E3932780025E0DF /* DataService.swift in Sources */,
+				4ECA9BF12E3AA86F0025E0DF /* LanguageManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		4ECA9BEC2E3AA5180025E0DF /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4ECA9BED2E3AA5180025E0DF /* en */,
+				4ECA9BEF2E3AA51B0025E0DF /* ar */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		4ECA9BBA2E37FA890025E0DF /* Debug */ = {
@@ -256,6 +385,7 @@
 				DEVELOPMENT_TEAM = 95R6F629SF;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ToDoApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -284,6 +414,7 @@
 				DEVELOPMENT_TEAM = 95R6F629SF;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ToDoApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -324,6 +455,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4ECA9BE22E3933590025E0DF /* XCRemoteSwiftPackageReference "SQLite" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/stephencelis/SQLite.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.15.4;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4ECA9BE32E3933590025E0DF /* SQLite */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4ECA9BE22E3933590025E0DF /* XCRemoteSwiftPackageReference "SQLite" */;
+			productName = SQLite;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 4ECA9BA92E37FA860025E0DF /* Project object */;
 }

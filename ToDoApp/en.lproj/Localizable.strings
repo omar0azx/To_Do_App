@@ -1,0 +1,21 @@
+/* 
+  Localizable.strings
+  ToDoApp
+
+  Created by omar alzhrani on 05/02/1447 AH.
+  
+*/
+
+"tasks_title" = "Tasks";
+"no_tasks" = "No tasks available";
+"delete_confirm" = "Confirm delete";
+"delete_message" = "Do you want to delete this task?";
+"delete" = "Delete";
+"add_task" = "Add Task";
+"edit_task" = "Edit Task";
+"task_title" = "Task Title";
+"task_details" = "Task Details";
+"please_enter_title" = "Please enter a task title";
+"please_enter_details" = "Please enter a task details";
+"settings" = "Settings";
+"language" = "Language";

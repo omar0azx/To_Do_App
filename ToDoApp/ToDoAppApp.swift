@@ -9,9 +9,14 @@ import SwiftUI
 
 @main
 struct ToDoAppApp: App {
+    @StateObject var lang = LanguageManager()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            AppNavigation()
+                .environmentObject(lang)
+                .id(lang.current)
+                .environment(\.layoutDirection, lang.current == "ar" ? .rightToLeft : .leftToRight)
         }
     }
 }

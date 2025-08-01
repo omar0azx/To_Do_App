@@ -1,0 +1,21 @@
+/* 
+  Localizable.strings
+  ToDoApp
+
+  Created by omar alzhrani on 05/02/1447 AH.
+  
+*/
+
+"tasks_title" = "المهام";
+"no_tasks" = "لا يوجد مهام";
+"delete_confirm" = "تأكيد الحذف";
+"delete_message" = "هل تريد حذف هذه المهمة؟";
+"delete" = "حذف";
+"add_task" = "إضافة مهمة";
+"edit_task" = "تعديل مهمة";
+"task_title" = "عنوان المهمة";
+"task_details" = "تفاصيل المهمة";
+"please_enter_title" = "الرجاء كتابة عنوان المهمة";
+"please_enter_details" = "الرجاء كتابة تفاصيل المهمة";
+"settings" = "الإعدادات";
+"language" = "اللغة";
